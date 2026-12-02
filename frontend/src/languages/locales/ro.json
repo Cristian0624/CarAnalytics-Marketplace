@@ -48,13 +48,13 @@
   "priceEstimator": {
     "steps": [
       "Introdu specificațiile mașinii",
-      "Comparăm cu anunțuri similare din baza de date",
-      "Primești prețul estimat de piață și intervalele de vânzare"
+      "Comparăm cu anunțuri similare din piață",
+      "Primești prețul estimat și intervalele de preț"
     ],
     "urlSteps": [
       "Lipește linkul anunțului de pe 999.md",
       "Extragem specificațiile și comparăm cu piața",
-      "Primești valoarea estimată de piață și intervalele de preț"
+      "Primești prețul estimat și intervalele de preț"
     ],
     "manualDescription": "Selectează marca, modelul, generația și specificațiile tehnice pentru a calcula prețul de piață.",
     "urlAnalyzer": {
@@ -442,17 +442,25 @@
         "emailLabel": "Email-ul tău (opțional)",
         "emailPlaceholder": "nume@example.com",
         "submit": "Trimite raportul",
+        "submitting": "Se trimite...",
+        "error": "Nu am putut trimite raportul. Te rugăm să încerci din nou.",
         "successTitle": "Raport recepționat!",
         "successMessage": "Îți mulțumim pentru ajutor! Raportul tău a fost înregistrat pentru investigație.",
         "close": "Închide"
       },
+      "streamTitle": "Ce spune comunitatea",
+      "anonymous": "Anonim",
       "reviewModal": {
         "title": "Scrie o recenzie a comunității",
         "subtitle": "Spune-le celorlalți cum te-a ajutat FaceAuto să analizezi prețurile și ofertele auto.",
         "ratingLabel": "Nota ta",
+        "nameLabel": "Numele tău (opțional)",
+        "namePlaceholder": "ex. Alexandru (sau lasă gol pentru Anonim)",
         "feedbackLabel": "Părerea ta",
         "feedbackPlaceholder": "Ce îți place la FaceAuto? Ce putem îmbunătăți?",
         "submit": "Trimite recenzia",
+        "submitting": "Se trimite...",
+        "error": "Nu am putut salva recenzia. Te rugăm să încerci din nou.",
         "successTitle": "Mulțumim!",
         "successMessage": "Recenzia ta a fost trimisă comunității.",
         "close": "Închide"
@@ -483,7 +491,8 @@
       "features": "Funcționalități",
       "pricing": "Prețuri",
       "terms": "Termeni și Condiții",
-      "privacy": "Politica de Confidențialitate"
+      "privacy": "Politica de Confidențialitate",
+      "contact": "Contact"
     }
   },
   "listings": {

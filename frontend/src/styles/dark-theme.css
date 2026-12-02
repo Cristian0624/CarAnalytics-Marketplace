@@ -52,8 +52,8 @@
   background: var(--dm-bg);
 }
 
-[data-theme="dark"] html,
-[data-theme="dark"] body {
+html[data-theme="dark"],
+html[data-theme="dark"] body {
   background-color: var(--dm-bg);
   color: var(--dm-text);
 }
@@ -208,6 +208,13 @@
   background: var(--dm-surface-2);
   border-color: var(--dm-border-strong);
   color: var(--dm-ink);
+}
+
+[data-theme="dark"] .home-estimator-field input:disabled,
+[data-theme="dark"] .home-estimator-field select:disabled {
+  background: #101824;
+  border-color: var(--dm-border);
+  color: #64748B;
 }
 
 [data-theme="dark"] .home-estimator-field input::placeholder {
@@ -410,6 +417,59 @@
   border-top-color: rgba(148, 163, 184, 0.14);
 }
 
+[data-theme="dark"] .footer-contact-link {
+  background: rgba(20, 184, 166, 0.14);
+  border-color: var(--dm-teal-border);
+  color: var(--dm-teal-soft) !important;
+}
+
+[data-theme="dark"] .footer-contact-link:hover {
+  background: rgba(20, 184, 166, 0.24);
+  border-color: var(--dm-teal);
+  color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .feedback-modal-error {
+  background: rgba(239, 68, 68, 0.14);
+  border-color: rgba(248, 113, 113, 0.35);
+  color: #FCA5A5;
+}
+
+[data-theme="dark"] .reviews-marquee-heading {
+  color: var(--dm-ink);
+}
+
+[data-theme="dark"] .review-float-card {
+  background: var(--dm-surface);
+  border-color: var(--dm-border);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42);
+}
+
+[data-theme="dark"] .review-float-card:hover {
+  border-color: var(--dm-teal);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.52);
+}
+
+[data-theme="dark"] .review-float-stars .is-empty {
+  color: #33455C;
+}
+
+[data-theme="dark"] .review-float-quote {
+  color: var(--dm-text);
+}
+
+[data-theme="dark"] .review-float-meta {
+  border-top-color: var(--dm-border);
+}
+
+[data-theme="dark"] .review-float-author {
+  color: var(--dm-ink);
+}
+
+[data-theme="dark"] .review-float-date {
+  color: var(--dm-muted);
+}
+
 /* ==========================================================================
    AUTOCOMPLETE
    ========================================================================== */
@@ -427,6 +487,14 @@
 [data-theme="dark"] .autocomplete-list li:hover {
   background: var(--dm-teal-tint);
   color: #FFFFFF;
+}
+
+[data-theme="dark"] .autocomplete-list::-webkit-scrollbar-thumb {
+  background-color: var(--dm-border-strong);
+}
+
+[data-theme="dark"] .autocomplete-list::-webkit-scrollbar-thumb:hover {
+  background-color: #475569;
 }
 
 [data-theme="dark"] .highlight-match {
@@ -792,6 +860,68 @@
   }
 }
 
+@media (max-width: 480px) {
+  [data-theme="dark"] .lf-panel {
+    background: var(--dm-surface) !important;
+  }
+  [data-theme="dark"] .lf-header,
+  [data-theme="dark"] .lf-footer {
+    background: #0F1722 !important;
+    border-color: var(--dm-border) !important;
+  }
+  [data-theme="dark"] .lf-body,
+  [data-theme="dark"] .lf-main {
+    background: var(--dm-bg) !important;
+  }
+  [data-theme="dark"] .lf-tree {
+    background: #0F1722 !important;
+    border-bottom-color: var(--dm-bg) !important;
+  }
+  [data-theme="dark"] .lf-tree .vt-list {
+    background: var(--dm-surface-2) !important;
+    border-color: var(--dm-border) !important;
+  }
+  [data-theme="dark"] .filter-group {
+    background: var(--dm-surface) !important;
+    border-color: var(--dm-border) !important;
+  }
+  [data-theme="dark"] .filter-group-header > label {
+    color: var(--dm-ink) !important;
+  }
+  [data-theme="dark"] .rs-header-val {
+    background: var(--dm-surface-2) !important;
+    color: var(--dm-text) !important;
+  }
+  [data-theme="dark"] .rs-header-val.is-filtered {
+    background: var(--dm-teal-tint) !important;
+    border-color: var(--dm-teal-border) !important;
+    color: var(--dm-teal-soft) !important;
+  }
+  [data-theme="dark"] .rs-preset-chip,
+  [data-theme="dark"] .lf-drop,
+  [data-theme="dark"] .lf-more-btn,
+  [data-theme="dark"] .lf-reset {
+    background: var(--dm-surface-2) !important;
+    border-color: var(--dm-border-strong) !important;
+    color: var(--dm-ink) !important;
+  }
+  [data-theme="dark"] .rs-preset-chip.active,
+  [data-theme="dark"] .lf-drop.has-value {
+    background: var(--dm-teal-tint) !important;
+    border-color: var(--dm-teal) !important;
+    color: var(--dm-teal-soft) !important;
+  }
+  [data-theme="dark"] .lf-drop-panel {
+    background: #141E2B !important;
+    border-color: var(--dm-border-strong) !important;
+  }
+  [data-theme="dark"] .filter-validation-error {
+    background: rgba(239, 68, 68, 0.16) !important;
+    border-color: rgba(248, 113, 113, 0.36) !important;
+    color: #FCA5A5 !important;
+  }
+}
+
 /* ==========================================================================
    CAR CARD & EXPANDED CAR MODAL
    ========================================================================== */
@@ -940,6 +1070,12 @@
   background: var(--dm-surface-2);
   border-color: var(--dm-border-strong);
   color: var(--dm-text);
+}
+
+[data-theme="dark"] .modal-history-btn-secondary:hover {
+  background: var(--dm-surface-3);
+  border-color: var(--dm-teal);
+  color: #FFFFFF;
 }
 
 [data-theme="dark"] .expanded-hero-metrics {
@@ -1316,8 +1452,57 @@
 }
 
 [data-theme="dark"] .risk-simple-gauge-bar,
-[data-theme="dark"] .risk-price-plot {
+[data-theme="dark"] .risk-price-plot,
+[data-theme="dark"] .risk-mileage-track {
   background: #243347;
+}
+
+[data-theme="dark"] .risk-mileage-gauge,
+[data-theme="dark"] .risk-price-chart-modern,
+[data-theme="dark"] .risk-kpi-real {
+  background: var(--dm-surface-2);
+  border-color: var(--dm-border);
+}
+
+[data-theme="dark"] .risk-kpi-expected,
+[data-theme="dark"] .risk-distribution-badge,
+[data-theme="dark"] .risk-gauge-pill-median {
+  background: var(--dm-teal-tint);
+  border-color: var(--dm-teal-border);
+  color: var(--dm-teal-soft);
+}
+
+[data-theme="dark"] .risk-leniency-pill {
+  background: rgba(56, 189, 248, 0.16);
+  border-color: rgba(56, 189, 248, 0.34);
+  color: #7DD3FC;
+}
+
+[data-theme="dark"] .risk-kpi-tone-positive {
+  background: rgba(34, 197, 94, 0.14);
+  border-color: rgba(74, 222, 128, 0.3);
+}
+
+[data-theme="dark"] .risk-kpi-tone-warning {
+  background: rgba(245, 158, 11, 0.14);
+  border-color: rgba(251, 191, 36, 0.32);
+}
+
+[data-theme="dark"] .risk-kpi-tone-danger {
+  background: rgba(239, 68, 68, 0.14);
+  border-color: rgba(248, 113, 113, 0.34);
+}
+
+[data-theme="dark"] .risk-chart-footer-legend {
+  border-top-color: var(--dm-border-strong);
+}
+
+[data-theme="dark"] .risk-legend-item span {
+  color: var(--dm-muted);
+}
+
+[data-theme="dark"] .risk-legend-item strong {
+  color: var(--dm-ink);
 }
 
 [data-theme="dark"] .risk-asking {
@@ -1400,12 +1585,14 @@
   color: var(--dm-text);
 }
 
-[data-theme="dark"] .risk-explanation summary {
+[data-theme="dark"] .risk-explanation summary,
+[data-theme="dark"] .risk-explanation-compact summary {
   background: var(--dm-surface-2);
   color: var(--dm-ink);
 }
 
-[data-theme="dark"] .risk-explanation summary:hover {
+[data-theme="dark"] .risk-explanation summary:hover,
+[data-theme="dark"] .risk-explanation-compact summary:hover {
   background: var(--dm-surface-3);
 }
 
@@ -1818,6 +2005,20 @@
   background: rgba(239, 68, 68, 0.14);
   border-color: rgba(248, 113, 113, 0.34);
   color: #FCA5A5;
+}
+
+[data-theme="dark"] .profile-tab-button {
+  color: var(--dm-muted);
+}
+
+[data-theme="dark"] .profile-tab-button:hover {
+  background: var(--dm-surface-2);
+  color: var(--dm-ink);
+}
+
+[data-theme="dark"] .profile-tab-button.active {
+  background: var(--dm-surface-2);
+  color: var(--dm-ink);
 }
 
 /* ==========================================================================

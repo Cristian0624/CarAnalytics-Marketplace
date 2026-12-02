@@ -48,13 +48,13 @@
   "priceEstimator": {
     "steps": [
       "Enter the vehicle specifications",
-      "We compare with similar listings in the database",
-      "You get the estimated market price and selling ranges"
+      "We compare with similar market listings",
+      "You get the market price and price ranges"
     ],
     "urlSteps": [
       "Paste the 999.md listing link",
-      "We extract the specifications and compare with the market",
-      "You get the estimated market value and price bands"
+      "We extract specs and compare with the market",
+      "You get the market value and price ranges"
     ],
     "manualDescription": "Select the brand, model, generation, and technical specifications to calculate the market price.",
     "urlAnalyzer": {
@@ -183,7 +183,7 @@
     ],
     "urlSteps": [
       "Paste the 999.md listing link",
-      "We extract the details and compare with the market",
+      "We extract details and compare with the market",
       "You get the deal grade, risks, and what to check"
     ],
     "modes": {
@@ -442,17 +442,25 @@
         "emailLabel": "Your Email (optional)",
         "emailPlaceholder": "name@example.com",
         "submit": "Submit Bug Report",
+        "submitting": "Submitting...",
+        "error": "Could not send the bug report. Please try again.",
         "successTitle": "Report Received!",
         "successMessage": "Thank you for helping us make FaceAuto better. We've logged your report for investigation.",
         "close": "Close"
       },
+      "streamTitle": "What our community says",
+      "anonymous": "Anonymous",
       "reviewModal": {
         "title": "Write a Community Review",
         "subtitle": "Tell others how FaceAuto helped you evaluate car prices and find deals.",
         "ratingLabel": "Your Rating",
+        "nameLabel": "Your Name (optional)",
+        "namePlaceholder": "e.g. Alex (or leave empty for Anonymous)",
         "feedbackLabel": "Your Feedback",
         "feedbackPlaceholder": "What do you like about FaceAuto? What could be improved?",
         "submit": "Submit Review",
+        "submitting": "Submitting...",
+        "error": "Could not save your review. Please try again.",
         "successTitle": "Thank You!",
         "successMessage": "Your review has been submitted to the community.",
         "close": "Close"
@@ -483,7 +491,8 @@
       "features": "Features",
       "pricing": "Pricing",
       "terms": "Terms and Conditions",
-      "privacy": "Privacy Policy"
+      "privacy": "Privacy Policy",
+      "contact": "Contact"
     }
   },
   "listings": {

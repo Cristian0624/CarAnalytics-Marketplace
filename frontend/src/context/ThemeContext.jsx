@@ -1,6 +1,7 @@
-import { createContext, useContext, useEffect, useState, useCallback, useMemo } from "react";
+import { createContext, useContext, useEffect, useLayoutEffect, useState, useCallback, useMemo } from "react";
 
 const STORAGE_KEY = "faceauto_theme";
+const useIsomorphicLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
 const ThemeContext = createContext({
   theme: "light",
   isDark: false,
@@ -27,7 +28,7 @@ function applyThemeToDocument(theme) {
 export function ThemeProvider({ children }) {
   const [theme, setThemeState] = useState(readStoredTheme);
 
-  useEffect(() => {
+  useIsomorphicLayoutEffect(() => {
     applyThemeToDocument(theme);
     try {
       window.localStorage.setItem(STORAGE_KEY, theme);
@@ -35,6 +36,16 @@ export function ThemeProvider({ children }) {
       // ignore storage errors (private browsing, etc.)
     }
   }, [theme]);
+
+  useEffect(() => {
+    function handleStorage(event) {
+      if (event.key !== STORAGE_KEY) return;
+      const next = event.newValue === "dark" ? "dark" : "light";
+      setThemeState(next);
+    }
+    window.addEventListener("storage", handleStorage);
+    return () => window.removeEventListener("storage", handleStorage);
+  }, []);
 
   const setTheme = useCallback((nextTheme) => {
     setThemeState(nextTheme === "dark" ? "dark" : "light");

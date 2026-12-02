@@ -49,7 +49,20 @@
 
 html,
 body {
-  transition: background-color 0.22s ease, color 0.22s ease;
+  background-color: var(--brand-offwhite);
+}
+
+:root[data-theme="dark"] {
+  --brand-offwhite: #0B111A;
+  --brand-surface: #121B26;
+  --brand-border: #243244;
+  --page-bg: #0B111A;
+  --text: #CBD5E1;
+  --text-h: #F1F5F9;
+  --bg: #121B26;
+  color-scheme: dark;
+  color: #CBD5E1;
+  background: #0B111A;
 }
 
 body {
