@@ -75,7 +75,7 @@ export default function FavouriteButton({ car }) {
       </button>
 
       {login && (
-        <Link to="/login">
+        <Link to="/login" className="favourite-login-link">
           {t("favouriteButton.loginToSave")}
         </Link>
       )}

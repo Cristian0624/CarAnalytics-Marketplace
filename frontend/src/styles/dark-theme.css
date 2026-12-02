@@ -1055,6 +1055,83 @@ html[data-theme="dark"] body {
 
 [data-theme="dark"] .car-modal-top-bar {
   background: linear-gradient(90deg, #0D151F 0%, #152231 100%);
+  border-bottom: none;
+}
+
+[data-theme="dark"] .car-modal-top-bar .favourite-star {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #cbd5e1;
+}
+
+[data-theme="dark"] .car-modal-top-bar .favourite-star.is-saved {
+  background: rgba(20, 184, 166, 0.2);
+  border-color: var(--dm-teal);
+  color: var(--dm-teal-soft);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-theme="dark"] .car-modal-top-bar .favourite-star:hover:not(:disabled) {
+    background: rgba(20, 184, 166, 0.2);
+    border-color: var(--dm-teal);
+    color: var(--dm-teal-soft);
+  }
+}
+
+[data-theme="dark"] .car-modal-top-bar .comparator-button,
+[data-theme="dark"] .car-modal-top-bar .original-listing-button {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .car-modal-top-bar .comparator-button-icon {
+  color: var(--dm-teal-soft);
+}
+
+[data-theme="dark"] .car-modal-top-bar .comparator-button:hover {
+  background: rgba(20, 184, 166, 0.2);
+  border-color: var(--dm-teal);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .car-modal-top-bar .comparator-button.active {
+  background: var(--dm-teal);
+  border-color: var(--dm-teal);
+  color: #0B111A;
+}
+
+[data-theme="dark"] .car-modal-top-bar .comparator-button.active .comparator-button-icon {
+  color: #0B111A;
+}
+
+[data-theme="dark"] .car-modal-top-bar .original-listing-button:hover {
+  background: rgba(251, 146, 60, 0.18);
+  border-color: #fb923c;
+  color: #ffedd5;
+}
+
+[data-theme="dark"] .car-modal-top-bar .close-card-button {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #cbd5e1;
+}
+
+[data-theme="dark"] .car-modal-top-bar .close-card-button:hover {
+  background: rgba(239, 68, 68, 0.22);
+  border-color: #f87171;
+  color: #fecaca;
+}
+
+[data-theme="dark"] .car-modal-top-bar .car-modal-back-button {
+  background: rgba(20, 184, 166, 0.16);
+  border-color: rgba(20, 184, 166, 0.45);
+  color: var(--dm-teal-soft);
+}
+
+[data-theme="dark"] .car-modal-top-bar .car-modal-back-button:hover {
+  background: var(--dm-teal);
+  color: #0B111A;
 }
 
 [data-theme="dark"] .modal-history-banner {
@@ -1999,6 +2076,26 @@ html[data-theme="dark"] body {
   background: var(--dm-teal-tint);
   border-color: var(--dm-teal);
   color: var(--dm-teal-soft);
+}
+
+[data-theme="dark"] .favourite-action a,
+[data-theme="dark"] .favourite-action a:visited,
+[data-theme="dark"] .favourite-login-link,
+[data-theme="dark"] .favourite-login-link:visited {
+  background: rgba(20, 184, 166, 0.16);
+  border-color: var(--dm-teal-border);
+  color: var(--dm-teal-soft);
+}
+
+[data-theme="dark"] .favourite-action a:hover,
+[data-theme="dark"] .favourite-login-link:hover {
+  background: var(--dm-teal);
+  border-color: var(--dm-teal);
+  color: #0B111A;
+}
+
+[data-theme="dark"] .favourite-action small {
+  color: #FCA5A5;
 }
 
 [data-theme="dark"] .saved-error {

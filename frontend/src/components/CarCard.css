@@ -410,84 +410,28 @@
     gap: 12px;
     margin: 0 -26px 20px;
     padding: 14px 26px;
-    background: linear-gradient(90deg, #17202A 0%, #1f2d3b 100%);
-    border-bottom: 2px solid var(--brand-teal, #14b8a6);
+    background: #ffffff;
+    border-bottom: none;
   }
 
   .car-modal-top-bar .favourite-star {
-    background: rgba(255, 255, 255, 0.08);
-    border-color: rgba(255, 255, 255, 0.18);
-    color: #cbd5e1;
+    background: #ffffff;
+    border-color: var(--brand-border, #e2e8f0);
+    color: #54666E;
   }
 
   .car-modal-top-bar .favourite-star.is-saved {
-    background: rgba(20, 184, 166, 0.2);
+    background: var(--brand-teal-tint, rgba(20, 184, 166, 0.12));
     border-color: var(--brand-teal, #14b8a6);
-    color: #5eead4;
+    color: var(--brand-teal-dark, #0d9488);
   }
 
   @media (hover: hover) and (pointer: fine) {
     .car-modal-top-bar .favourite-star:hover:not(:disabled) {
-      background: rgba(20, 184, 166, 0.2);
+      background: var(--brand-teal-tint, rgba(20, 184, 166, 0.12));
       border-color: var(--brand-teal, #14b8a6);
-      color: #5eead4;
+      color: var(--brand-teal-dark, #0d9488);
     }
-  }
-
-  .car-modal-top-bar .comparator-button,
-  .car-modal-top-bar .original-listing-button {
-    background: rgba(255, 255, 255, 0.08);
-    border-color: rgba(255, 255, 255, 0.18);
-    color: #f8fafc;
-  }
-
-  .car-modal-top-bar .comparator-button-icon {
-    color: #5eead4;
-  }
-
-  .car-modal-top-bar .comparator-button:hover {
-    background: rgba(20, 184, 166, 0.2);
-    border-color: var(--brand-teal, #14b8a6);
-    color: #ffffff;
-  }
-
-  .car-modal-top-bar .comparator-button.active {
-    background: var(--brand-teal, #14b8a6);
-    border-color: var(--brand-teal, #14b8a6);
-    color: #17202A;
-  }
-
-  .car-modal-top-bar .comparator-button.active .comparator-button-icon {
-    color: #17202A;
-  }
-
-  .car-modal-top-bar .original-listing-button:hover {
-    background: rgba(251, 146, 60, 0.18);
-    border-color: #fb923c;
-    color: #ffedd5;
-  }
-
-  .car-modal-top-bar .close-card-button {
-    background: rgba(255, 255, 255, 0.08);
-    border-color: rgba(255, 255, 255, 0.18);
-    color: #cbd5e1;
-  }
-
-  .car-modal-top-bar .close-card-button:hover {
-    background: rgba(239, 68, 68, 0.22);
-    border-color: #f87171;
-    color: #fecaca;
-  }
-
-  .car-modal-top-bar .car-modal-back-button {
-    background: rgba(20, 184, 166, 0.16);
-    border-color: rgba(20, 184, 166, 0.45);
-    color: #5eead4;
-  }
-
-  .car-modal-top-bar .car-modal-back-button:hover {
-    background: var(--brand-teal, #14b8a6);
-    color: #17202A;
   }
 
   .car-modal-top-left {
@@ -1808,6 +1752,11 @@
     height: 34px;
     border-radius: 9px;
     padding: 5px;
+  }
+  .car-modal-top-left .favourite-login-link {
+    padding: 5px 9px;
+    font-size: 11px;
+    border-radius: 8px;
   }
   .car-modal-back-button {
     height: 34px;
